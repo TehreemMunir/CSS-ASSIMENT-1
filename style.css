@@ -1,0 +1,32 @@
+h1:hover {
+    color:#FF69B4;
+    background-color:pink;
+    text-shadow: #FF69B4 2px 2px 2px;
+    font-family: 'Lobster', cursive;
+    text-align: center;
+}
+
+.cute:hover{
+    color:purple;
+    background-color: rgb(231, 37, 231);
+    font-family: 'Dancing Script', cursive;
+}
+
+.pink:hover {
+    color :#ff87c3;
+    background-color: black;
+    font-family: "Danfo", serif;
+}
+
+.flowers:hover {
+    color:#F9629F;
+    background-color:#eec0c8;
+    font-family: 'Fascinate Inline', cursive;
+}
+
+.pinple:hover {
+    color:pink;
+    background-color: purple;
+    font-family: 'Londrina Shadow  ', cursive;
+    text-align: center;
+}
